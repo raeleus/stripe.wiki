@@ -3,4 +3,4 @@
 **Features**  
 • [Stripe Widgets](https://github.com/raeleus/stripe/wiki/Stripe-Widgets)  
 • [FreeType Skin Loader](https://github.com/raeleus/skin-composer/wiki/Creating-FreeType-Fonts#using-a-custom-serializer)  
-• [Scene Composer](https://github.com/raeleus/skin-composer/wiki#scene-composer)  
+• [Scene Composer Stage Builder](https://github.com/raeleus/skin-composer/wiki#scene-composer)  
