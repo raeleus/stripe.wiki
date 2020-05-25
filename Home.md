@@ -4,4 +4,4 @@
 
 **FreeType Skin Loader** can be used to load FreeType fonts from a Skin JSON. This is typically used in conjunction with Skin Composer. Please see the [Skin Composer documentation](https://github.com/raeleus/skin-composer/wiki/Creating-FreeType-Fonts#using-a-custom-serializer).
 
-**Scene Composer** documentation is on the [Skin Composer wiki](https://github.com/raeleus/skin-composer/wiki#scene-composer).
+**Scene Composer Stage Builder** documentation is on the [Skin Composer wiki](https://github.com/raeleus/skin-composer/wiki#scene-composer).
