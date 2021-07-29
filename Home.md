@@ -10,7 +10,7 @@
 * DraggableTextList: an easy to use implementation of DraggableList featuring text elements.
 * DraggableSelectBox: shows/hides a DraggableTextList when clicked and allows users to select an element.
 * PopTable: a powerful replacement for Window, Dialog, and TextToolTip.
-* RangeSlider: a simple alternative to Slider which allows users to specify a range with two knobs.
+* [RangeSlider](https://github.com/raeleus/stripe/wiki/RangeSlider): a simple alternative to Slider which allows users to specify a range with two knobs.
 * Spinner: a number spinner allowing the user to type a number or press a button to increment/decrement.
 * StripeMenuBar: a menu bar implementation that can be designed using a builder pattern.
 
