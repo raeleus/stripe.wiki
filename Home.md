@@ -2,7 +2,7 @@
 
 # Stripe Widgets
 
-**Stripe Widgets** is a collection of [custom Scene2D.UI widgets](https://github.com/raeleus/stripe/wiki/Stripe-Widgets). Progress is in development.
+**Stripe Widgets** is a collection of custom Scene2D.UI widgets and utilities. Progress is in development.
 
 ## Widgets
 
