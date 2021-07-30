@@ -4,6 +4,9 @@ The RangeSlider is a simple alternative to Slider which allows users to specify 
 ## RangeSliderStyle
 
 All the fields for RangeSliderStyle are optional. knobBegin is oriented on the left side and represents the start of the selected range. knobEnd is oriented on the right side and represents the end of the selected range.
+
+![preview](https://user-images.githubusercontent.com/12948924/127661719-41db8799-0efc-48ec-a4a4-195924d62734.png)
+
 * background: a drawable that is displayed behind all the other components. It is the main bar that represents the unfilled range. The padding of the drawable defines the area where the progressKnob is drawn and the minimum/maximum positions of the knobs.
 * backgroundDisabled: the disabled state of the background.
 * progressKnob: a drawable this is drawn between the positions of the beginning and end of the range.
@@ -66,3 +69,4 @@ rangeSlider.addListener(new ChangeListener() {
     }
 });
 ```
+![image](https://user-images.githubusercontent.com/12948924/127662157-433a3d49-3f18-4fea-8f9e-e62e3dc0f4d3.png)
