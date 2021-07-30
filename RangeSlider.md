@@ -42,3 +42,27 @@ Or load the style from a skin.
 ```java
 RangeSlider rangeSlider = new RangeSlider(skin, "styleName");
 ```
+
+Then set the properties of your slider:
+```java
+rangeSlider.setIncrement(1); //the incremental value that the knob positons are rounded to
+rangeSlider.setMinimum(0); //the minimum value that either knob can be set to
+rangeSlider.setMaximum(100); //the maximum value that either knob can be set to
+rangeSlider.setValueBegin(0);//the initial value of the knob on the left
+rangeSlider.setValueEnd(100);// the initial value of the know on the right
+```
+
+Then add it to your  layout:
+```java
+table.add(rangeSlider);
+```
+
+Retrieving the values of the slider is a simple operation:
+```java
+rangeSlider.addListener(new ChangeListener() {
+    @Override
+    public void changed(ChangeEvent event, Actor actor) {
+        System.out.println("begin = " + rangeSlider.getValueBegin() + " end = " + rangeSlider.getValueEnd());
+    }
+});
+```
