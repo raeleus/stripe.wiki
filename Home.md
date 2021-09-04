@@ -14,7 +14,7 @@
 * ResizeWidget: A container that allows the user to dynamically resize and position a child widget by dragging resize handles.
 * Spinner: a number spinner allowing the user to type a number or press a button to increment/decrement.
 * StripeMenuBar: a menu bar implementation that can be designed using a builder pattern.
-* ViewportWidget: A widget that allows you to embed an entire viewport as part of your UI.
+* [ViewportWidget](https://github.com/raeleus/stripe/wiki/ViewportWidget): A widget that allows you to embed an entire viewport as part of your UI.
 
 ## Utilities
 
