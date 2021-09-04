@@ -11,3 +11,14 @@ All the fields of ResizeWidgetStyle are optional, but if you don't specify a han
 * The "minorHandle" Drawable is center aligned in the middle of each edge. This could be the same as the normal "handle", but you can add some variation by making it even smaller, for example.
 * The "background" is drawn behind the child widget. This can be a simple outline so that the user can see the edges of the widget. The content padding of the background will be applied to the child widget.
 * The "foreground" is drawn in front of the child widget. You can use this as a kind of highlight to signify that the widget is resizable.
+
+## How to use ResizeWidget
+
+Create a ResizeWidget and specify the child you wish to manipulate:
+
+```java
+Image image = new Image(skin.getDrawable("island"));
+ResizeWidget resizeWidget = new ResizeWidget(image, skin, "default");
+```
+
+Think of the ResizeWidget itself as the space that the child widget must stay inside. The user can not scale or drag the child beyond the bounds of the ResizeWidget. So it's important to give the widget as much space as necessary.
