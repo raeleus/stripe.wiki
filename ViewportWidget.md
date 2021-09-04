@@ -32,5 +32,6 @@ Ensure that you are rendering the viewports in the order that you intend. You wo
         spriteBatch.draw(textureRegion, 0, 0);
         spriteBatch.end();
 ```
+![image](https://user-images.githubusercontent.com/12948924/132102188-0b5f3289-cae5-4262-8af0-fae82cbc548c.png)
 
-![image](https://user-images.githubusercontent.com/12948924/132102128-406859e8-21ad-46c9-8035-9e5c612270e0.png)
+See the [ViewportWidgetTest](https://github.com/raeleus/stripe/blob/master/test/src/com/ray3k/stripe/test/ViewportWidgetTest.java) for a resizable example.
