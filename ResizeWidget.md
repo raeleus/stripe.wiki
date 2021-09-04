@@ -5,7 +5,7 @@ Scene2D is great at resizing elements programatically, but sometimes you want th
 
 All the fields of ResizeWidgetStyle are optional, but if you don't specify a handle, it will be impossible for the user to resize the widget.
 
-![ResizeWidget](https://user-images.githubusercontent.com/12948924/132103654-2ecee507-0881-4749-8221-4fe8ac458fb5.png)
+![ResizeWidget](https://user-images.githubusercontent.com/12948924/132109248-a8a15402-c3dd-4bc7-b33f-91ff752b4cc7.png)
 
 * The "handle" Drawable is center aligned on each of the corners. A small, outlined rectangle is what most people expect with a resizable widget.
 * The "minorHandle" Drawable is center aligned in the middle of each edge. This could be the same as the normal "handle", but you can add some variation by making it even smaller, for example.
