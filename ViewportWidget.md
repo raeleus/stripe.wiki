@@ -18,19 +18,20 @@ table.add(viewportWidget);
 
 Ensure that you are rendering the viewports in the order that you intend. You won't be able to see your game if it's completely obscured by your UI and vice versa. It is not rendered in the depth specified by Scene2D. Follow the typical instructions to render your game and switch between ViewPorts:
 ```java
-        //Conduct your game logic and make sure the stage is updated before the viewports are drawn
-        stage.act();
+//Conduct your game logic and make sure the stage is updated before the viewports are drawn
+stage.act();
 
-        stage.getViewport().apply();
-        stage.draw();
+stage.getViewport().apply();
+stage.draw();
 
-        gameViewport.apply(true);
-        spriteBatch.setProjectionMatrix(gameViewport.getCamera().combined);
-        TextureRegion textureRegion = skin.getRegion("island");
-        spriteBatch.begin();
-        //draw your game here
-        spriteBatch.draw(textureRegion, 0, 0);
-        spriteBatch.end();
+//pass a "true" if you want to center the camera
+gameViewport.apply(true);
+spriteBatch.setProjectionMatrix(gameViewport.getCamera().combined);
+TextureRegion textureRegion = skin.getRegion("island");
+spriteBatch.begin();
+//draw your game here
+spriteBatch.draw(textureRegion, 0, 0);
+spriteBatch.end();
 ```
 ![image](https://user-images.githubusercontent.com/12948924/132102188-0b5f3289-cae5-4262-8af0-fae82cbc548c.png)
 
