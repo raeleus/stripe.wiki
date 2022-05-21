@@ -34,13 +34,23 @@ Perhaps you want to prevent it from leaving the stage at all. To do that, call `
 
 If you just want the table to be centered in the middle of the stage at all times, call `setKeepCenteredInWindow(keepCenteredInWindow)`.
 
+#### Automatic Resizing
 
-* setHideOnUnfocus(boolean hideOnUnfocus)
-* setAutomaticallyResized(boolean automaticallyResized)
-* setModal(boolean modal)
-* setHighlightActor(Actor highlightActor)
-* setHighlightAlpha(float highlightAlpha)
-* KeyListener
+The PopTable automatically resizes itself as new widgets are added to its layout. You may want to turn this off if you want to maintain a specific size: `setAutomaticallyResized(false)`
+
+#### Dialogs and tutorials
+
+If you are using the PopTable like a dialog window, a trendy thing to do is to hide the table when the user clicks away from it. Call `setHideOnUnfocus(true)`.
+
+In that same regard, you may want to prevent the user from interacting with anything outside of the PopTable until it's completely hidden. Call `setModal(true)`.
+
+A great way to use a PopTable is to implement it as a tutorial pop up. Often these popups will need to highlight a part of the interface or game area. Ensure that your style uses a background drawable then use `setHighlightActor(highlightActor)`. If you want to dimly highlight the Actor, change the highlight alpha: `setHighlightAlpha(float highlightAlpha)`
+
+#### Reacting to key presses
+
+For convenience, you can attach a KeyListener to the PopTable to capture key presses. This is a convenient way to hide the table when "escape" is pressed.
+
+`popTable.key(Keys.ESCAPE, () -> popTable.hide());`
 
 ## PopTableClickListener
 
