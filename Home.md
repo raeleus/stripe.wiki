@@ -9,7 +9,7 @@
 * DraggableList: an extendable list that allows users to drag and drop elements to rearrange their order. The elements can be any kind of widget.
 * DraggableTextList: an easy to use implementation of DraggableList featuring text elements.
 * DraggableSelectBox: shows/hides a DraggableTextList when clicked and allows users to select an element.
-* PopTable: a powerful replacement for Window, Dialog, and TextToolTip.
+* [PopTable](https://github.com/raeleus/stripe/wiki/PopTable): a powerful replacement for Window, Dialog, and TextToolTip.
 * [RangeSlider](https://github.com/raeleus/stripe/wiki/RangeSlider): a simple alternative to Slider which allows users to specify a range with two knobs.
 * [ResizeWidget](https://github.com/raeleus/stripe/wiki/ResizeWidget): A container that allows the user to dynamically resize and position a child widget by dragging resize handles.
 * Spinner: a number spinner allowing the user to type a number or press a button to increment/decrement.
