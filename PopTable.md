@@ -54,4 +54,18 @@ For convenience, you can attach a KeyListener to the PopTable to capture key pre
 
 ## PopTableClickListener
 
+A PopTable can be attached to an actor and be shown when the user clicks on it. To do this, simply create a PopTableClickListener and add it as a listener.
+
+```java
+PopTableClickListener listener = new PopTableClickListener(Align.right, Align.left, popTableStyle);
+someActor.addListener(listener);
+```
+
+Add whatever widgets you desire to the PopTable.
+
+```java
+PopTable popTable = listener.getPopTable();
+popTable.add(someWidget)
+```
+
 ## PopTableHoverListener
