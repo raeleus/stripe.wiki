@@ -8,6 +8,24 @@ PopTable is a powerful replacement for Window, Dialog, and TextToolTip.
 
 ### Creating a PopTable
 
+After you have created a PopTableStyle or attached it to a Skin, create a PopTable just like you would for any other widget:
+
+```java
+PopTable popTable = new PopTable(style);
+```
+
+PopTables, however, should not be added to a layout. They can be added to the stage by calling show():
+
+```java
+popTable.show(stage);
+```
+
+The above will add the PopTable to the stage and fade it in through Scene2D actions. If you want to provide a different Action, call the overloaded method:
+
+```java
+popTable.show(stage, Actions.sequence(Actions.movetoAligned(0, stage.getHeight / 2, Align.right), Actions.moveToAligned(stage.getWidth / 2, stage.getHeight / 2, Align.center)));
+```
+
 ### Manipulating the table
 
 The power of PopTable lies in the methods you can call on it to make it behave in various ways.
@@ -26,13 +44,13 @@ Once a PopTable is attached to an actor, it will follow that actor as it moves a
 
 #### Dragging and keep within the stage
 
-Besides changing the position of the PopTable manually, you can allow the user to drag it with `setDraggable(draggable)`. It will follow the movements of the mouse as long as the user is dragging directly on the table and no child widget is capturing the input.
+Besides changing the position of the PopTable manually, you can allow the user to drag it with `setDraggable(true)`. It will follow the movements of the mouse as long as the user is dragging directly on the table and no child widget is capturing the input.
 
 The user may drag it out of the stage. To move it back in, call `moveToInsideStage()`. It will move back to the closest edge.
 
-Perhaps you want to prevent it from leaving the stage at all. To do that, call `setKeepSizedWithinStage(keepSizedWithinStage)`. That will prevent the table from being moved or resized beyond the edges of the stage.
+Perhaps you want to prevent it from leaving the stage at all. To do that, call `setKeepSizedWithinStage(true)`. That will prevent the table from being moved or resized beyond the edges of the stage.
 
-If you just want the table to be centered in the middle of the stage at all times, call `setKeepCenteredInWindow(keepCenteredInWindow)`.
+If you just want the table to be centered in the middle of the stage at all times, call `setKeepCenteredInWindow(true)`.
 
 #### Automatic Resizing
 
@@ -44,7 +62,7 @@ If you are using the PopTable like a dialog window, a trendy thing to do is to h
 
 In that same regard, you may want to prevent the user from interacting with anything outside of the PopTable until it's completely hidden. Call `setModal(true)`.
 
-A great way to use a PopTable is to implement it as a tutorial pop up. Often these popups will need to highlight a part of the interface or game area. Ensure that your style uses a background drawable then use `setHighlightActor(highlightActor)`. If you want to dimly highlight the Actor, change the highlight alpha: `setHighlightAlpha(float highlightAlpha)`
+A great way to use a PopTable is to implement it as a tutorial pop up. Often these popups will need to highlight a part of the interface or game area. Ensure that your style uses a background drawable then use `setHighlightActor(highlightActor)`. If you want to dimly highlight the Actor, change the highlight alpha: `setHighlightAlpha(highlightAlpha)`
 
 #### Reacting to key presses
 
@@ -69,3 +87,17 @@ popTable.add(someWidget)
 ```
 
 ## PopTableHoverListener
+
+A PopTable can be attached to an actor and be shown when the user hovers over it. To do this, simply create a PopTableHoverListener and add it as a listener.
+
+```java
+PopTableHoverListener listener = new PopTableHoverListener(Align.right, Align.left, popTableStyle);
+someActor.addListener(listener);
+```
+
+Add whatever widgets you desire to the PopTable.
+
+```java
+PopTable popTable = listener.getPopTable();
+popTable.add(someWidget)
+```
