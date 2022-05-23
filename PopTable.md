@@ -1,4 +1,4 @@
-PopTable is a powerful replacement for Window, Dialog, and TextToolTip.
+PopTable is a powerful replacement for Window, Dialog, and TextToolTip. It is implemented by many of the widgets found in Stripe. Using one is as simple as using a normal table, yet it can do wonderful things like automatically attaching to another actor, highlighting an actor for tutorials, and automatically resizing/repositioning  based on the stage's bounds.
 
 # PopTableStyle
 
