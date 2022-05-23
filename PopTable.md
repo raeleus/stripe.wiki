@@ -12,7 +12,7 @@ You can use PopTable without a style which will mean that the contents will floa
 
 # Code
 
-The PopTable suite consists of the base class PopTable and the listener classes PopTableClickListener and PopTableHoverListener.
+The PopTable suite consists of the base class PopTable and the listener classes PopTableClickListener/PopTableHoverListener.
 
 ## PopTable
 
