@@ -6,7 +6,7 @@ PopTableStyle only has two optional values:
 
 **background** is a drawable that will be set as the background of the table. If you're using PopTable like a dialog, this would be the window graphic.
 
-**stage background** is a drawable that is added to the Stage directly behind the PopTable. A partially transparent image is great for modal dialogs and when you use the actorHighlight feature for tutorial screens.
+**stageBackground** is a drawable that is added to the Stage directly behind the PopTable. A partially transparent image is great for modal dialogs and when you use the actorHighlight feature for tutorial screens.
 
 You can use PopTable without a style which will mean that the contents will float above the rest of your document.
 
