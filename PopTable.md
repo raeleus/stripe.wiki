@@ -70,6 +70,16 @@ For convenience, you can attach a KeyListener to the PopTable to capture key pre
 
 `popTable.key(Keys.ESCAPE, () -> popTable.hide());`
 
+### Hiding a PopTable
+
+When you are done with a PopTable and want to hide it, call `popTable.hide()`
+
+The above code will fade out the PopTable and remove it from the Stage. If you want to use a different Scene2D action, use the overloaded method:
+
+```java
+popTable.hide(stage, Actions.moveToAligned(0, popTable.getY(), Align.right));
+```
+
 ## PopTableClickListener
 
 A PopTable can be attached to an actor and be shown when the user clicks on it. To do this, simply create a PopTableClickListener and add it as a listener.
