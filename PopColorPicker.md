@@ -26,3 +26,18 @@ picker.show(stage, Actions.sequence(Actions.movetoAligned(0, stage.getHeight / 2
 ```
 
 # PopColorPickerListener
+
+To react to the user's selection, you must create a PopColorPickerListener and add it to the picker.
+```java
+colorPicker.addListener(new PopColorPickerListener() {
+    picked(Color color) {
+        ...
+    }
+
+    cancelled() {
+        ...
+    }
+}
+```
+
+The picked(...) method is called when the user selects a color and clicks "OK". The color parameter is the color that user selected. The cancelled() method is called when the user clicks "Cancel".
