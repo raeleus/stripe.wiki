@@ -10,6 +10,19 @@ Once you have created the PopColorPickerStyle or added it to your Skin, simply c
 PopColorPicker popColorPicker = new PopColorPicker(originalColor, style);
 ```
 
-**originalColor** is the color that you want the picker to start with. It will be displayed as the "old" color in the interface while the user mixes a new one. If you don't want the 
+**originalColor** is the color that you want the picker to start with. It will be displayed as the "old" color in the interface while the user mixes a new one. If you don't want to display an old color, set originalColor to null.
+
+To display the color picker, call the show(...) method.
+
+```java
+popColorPicker.show(stage)
+```
+
+This will fade in the picker. If you want to create your own transition, use the following overloaded method:
+
+```java
+picker.show(stage, Actions.sequence(Actions.movetoAligned(0, stage.getHeight / 2, Align.right), Actions.moveToAligned(stage.getWidth / 2, stage.getHeight / 2, Align.center)));
+
+```
 
 # PopColorPickerListener
