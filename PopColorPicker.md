@@ -2,6 +2,8 @@ PopColorPicker is an advanced color picker for use with Scene2D. It allows you t
 
 # PopColorPickerStyle
 
+
+
 # Showing the PopColorPicker
 
 Once you have created the PopColorPickerStyle or added it to your Skin, simply create an instance of the PopColorPicker.
