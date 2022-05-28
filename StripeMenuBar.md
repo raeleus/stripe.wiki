@@ -18,6 +18,18 @@ The rest of the fields are optional, but you will likely want to utilize all of 
 
 `menuBar` is a drawable for the bar that goes across the top of the stage.
 
-'subMenuBackground` is a
+`subMenuBackground` is a drawable for the background of each pop up menu.
+
+`itemUp` is a drawable for the background of each clickable menu item. This is the normal, unclicked state of the item.
+
+`itemOver` is a drawable for the background of each clickable menu item. This is the hover state when the mouse is over the item.
+
+`itemDown` is a drawable for the background of each clickable menu item. This is the pressed state when the user clicks the item.
+
+`itemOpen` is a drawable for the background of each clickable menu item. This is the open state when the item is selected.
+
+`itemDisabled` is a drawable for the background of each clickable menu item. This is the disabled state when the item is disabled.
+
+`menuUp` is a drawable for the background of each clickable top level menu. This is the normal, unclicked state of the item. If it is not provided, it is defaulted to the `itemUp` d
 
 # Building a StripeMenuBar
