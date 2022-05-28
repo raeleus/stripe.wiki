@@ -30,6 +30,24 @@ The rest of the fields are optional, but you will likely want to utilize all of 
 
 `itemDisabled` is a drawable for the background of each clickable menu item. This is the disabled state when the item is disabled.
 
-`menuUp` is a drawable for the background of each clickable top level menu. This is the normal, unclicked state of the item. If it is not provided, it is defaulted to the `itemUp` d
+`menuUp` is a drawable for the background of each clickable top level menu. This is the normal, unclicked state of the menu item. If it is not provided, it is defaulted to the `itemUp` drawable.
+
+`menuOver` is a drawable for the background of each clickable top level menu. This is the hover state when the mouse is over the menu item. If it is not provided, it is defaulted to the `itemOver` drawable.
+
+`menuDown` is a drawable for the background of each clickable top level menu. This is the pressed state when the user clicks the menu item. If it is not provided, it is defaulted to the `itemDown` drawable.
+
+`menuOpen` is a drawable for the background of each clickable top level menu. This is the open state when the menuu item is selected. If it is not provided, it is defaulted to the `itemOpen` drawable.
+
+`menuDisabled` is a drawable for the background of each clickable top level menu. This is the disabled state when the menu item is disabled.
+
+`submenuUp` is a drawable for the background of each clickable submenu. This is the normal, unclicked state of the submenu item. If it is not provided, it is defaulted to the `itemUp` drawable.
+
+`submenuOver` is a drawable for the background of each clickable top level submenu. This is the hover state when the mouse is over the submenu item. If it is not provided, it is defaulted to the `itemOver` drawable.
+
+`submenuDown` is a drawable for the background of each clickable top level submenu. This is the pressed state when the user clicks the submenu item. If it is not provided, it is defaulted to the `itemDown` drawable.
+
+`submenuOpen` is a drawable for the background of each clickable top level submenu. This is the open state when the submenu item is selected. If it is not provided, it is defaulted to the `itemOpen` drawable.
+
+`submenuDisabled` is a drawable for the background of each clickable top level submenu. This is the disabled state when the submenu item is disabled.
 
 # Building a StripeMenuBar
