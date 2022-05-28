@@ -52,4 +52,21 @@ The rest of the fields are optional, but you will likely want to utilize all of 
 
 # Building a StripeMenuBar
 
-Create a StripeMenuBar by passing in the style you created or the Skin that you added style to. You must also
+Create a StripeMenuBar by passing in the style you created or the Skin that you added style to.
+
+```java
+StripeMenuBar menuBar = new StripeMenuBar(stage, style);
+```
+
+Make sure to add it to your layout. Typically the menu bar is positioned at the top of the screen.
+
+```java
+Table root = new Table();
+root.setFillParent(true);
+stage.addActor(root);
+
+root.top();
+root.add(menuBar).growX();
+```
+
+You can design your menu elements using the Builder
