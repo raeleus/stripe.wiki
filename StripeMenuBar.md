@@ -51,3 +51,5 @@ The rest of the fields are optional, but you will likely want to utilize all of 
 `submenuDisabled` is a drawable for the background of each clickable top level submenu. This is the disabled state when the submenu item is disabled.
 
 # Building a StripeMenuBar
+
+Create a StripeMenuBar by passing in the style you created or the Skin that you added style to. You must also
