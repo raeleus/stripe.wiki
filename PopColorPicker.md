@@ -1,8 +1,34 @@
 PopColorPicker is an advanced color picker for use with Scene2D. It allows you to mix your own color using HSB or HSL color models. You can also select from preconfigured color swatches or create your own. It is built on top of the PopTable class, so make sure to check the documentation for all the available options.
 
 # PopColorPickerStyle
+The PopColorPicker is comprised of many component widgets, so the style is fairly large:
 
-
+## titleBarBackground
+This is the background for the title and buttons along the top of the widget.
+## labelStyle
+## textButtonStyle
+## fileTextButtonStyle
+scrollPaneStyle
+colorSwatch
+colorSwatchNew
+colorSwatchPopBackground
+previewSwatchBackground
+previewSwatchOld
+previewSwatchNew
+previewSwatchSingleBackground
+previewSwatchSingle
+textFieldStyle
+hexTextFieldStyle
+colorSwatchPopPreview
+colorSliderBackground
+colorSliderKnobHorizontal
+colorSliderKnobVertical
+colorKnobCircleBackground
+colorKnobCircleForeground
+radioButtonStyle
+increaseButtonStyle
+decreaseButtonStyle
+checkerBackground
 
 # Showing the PopColorPicker
 
