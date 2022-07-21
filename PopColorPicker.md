@@ -13,9 +13,17 @@ This is the style used to draw the majority of labels in the widget.
 This is the style used for the "OK" and "Cancel" buttons.
 
 ### fileTextButtonStyle
+These are the buttons along the title bar that toggle between "HSB", "HSL", and "Swatches" modes. Make sure to define a checked state for the button so that the currently selected mode can be indicated.
+
 ### scrollPaneStyle
+As the user adds more custom swatches, the list grows with a scrollpane to navigate.
+
 ### colorSwatch
+This should be a box drawable with a white background that can easily be tinted. These represent each available swatch in the "swatches" menu.
+
 ### colorSwatchNew
+
+
 ### colorSwatchPopBackground
 ### previewSwatchBackground
 ### previewSwatchOld
@@ -31,9 +39,16 @@ This is the style used for the "OK" and "Cancel" buttons.
 ### colorKnobCircleBackground
 ### colorKnobCircleForeground
 ### radioButtonStyle
+These are the buttons next to each available color display mode. They need to have a checked state to indicate which mode the user has selected.
+
 ### increaseButtonStyle
+These are the buttons next to the color fields that allow the user to increase the value by one step.
+
 ### decreaseButtonStyle
+These are the buttons next to the color fields that allow the user to increase the value by one step.
+
 ### checkerBackground
+This should be a tileable drawable that will serve as the background for any color that shows trans
 
 # Showing the PopColorPicker
 
