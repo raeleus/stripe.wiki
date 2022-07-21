@@ -3,6 +3,8 @@ PopColorPicker is an advanced color picker for use with Scene2D. It allows you t
 # PopColorPickerStyle
 The PopColorPicker is comprised of many component widgets, so the style is fairly large:
 
+You may download the Skin Composer or TextraTypist Playground assets to get started, or you can create your own style:
+
 ### titleBarBackground  
 This is the background for the title and buttons along the top of the widget.
 
@@ -19,25 +21,53 @@ These are the buttons along the title bar that toggle between "HSB", "HSL", and 
 As the user adds more custom swatches, the list grows with a scrollpane to navigate.
 
 ### colorSwatch
-This should be a box drawable with a white background that can easily be tinted. These represent each available swatch in the "swatches" menu.
+This should be a box Drawable with a white portion that can easily be tinted. These represent each available swatch in the "swatches" menu.
 
 ### colorSwatchNew
-
+This is a Drawable that can be clicked by the user to create a new custom swatch in the "swatches" menu.
 
 ### colorSwatchPopBackground
+The background Drawable for the pop up when the user hovers over a selectable swatch.
+
 ### previewSwatchBackground
+The background Drawable for the preview  swatch at the bottom of the widget. It will also outline the previewSwatchOld and previewSwatchNew Drawables. This swatch is displayed when the picker is initialized with a starting Color.
+
 ### previewSwatchOld
+The foreground Drawable for the preview swatch at the bottom of the widget. This is the Drawable that will be tinted by the original color passed to the color picker. It is overlayed on top of previewSwatchNew, so make sure that it is designed to be seen through partially. Also make sure to pad with transparent pixels because it is sized to the previewSwatchBackground.
+
 ### previewSwatchNew
+The foreground Drawable for the preview swatch at the bottom of the widget. This is the Drawable that will be tinted by the user's selected color. previewSwatchOld is overlayed on top of this one. Make sure to pad with transparent pixels because it is sized to the previewSwatchBackground.
+
 ### previewSwatchSingleBackground
+The background Drawable for the preview swatch at the bottom of the widget. It will also outline the previewSwatchSingle Drawable. This swatch is displayed when the picker is not initialized with a starting Color.
+
 ### previewSwatchSingle
+The foreground Drawable for the preview swatch at the bottom of the widget. This is the Drawable that will be tinted by the user's selected color.
+
 ### textFieldStyle
+The TextFieldStyle for the numbered color fields.
+
 ### hexTextFieldStyle
+The TextFieldStyle for the hexadecimal field.
+
 ### colorSwatchPopPreview
+The Drawable for the preview swatch when the user hovers over a selectable swatch. It is tinted the color of the associated swatch.
+
 ### colorSliderBackground
+The background Drawable for the HSB, HSL, and alpha model sliders. It will be used  in both the horizontal and vertical bars.
+
 ### colorSliderKnobHorizontal
+The knob Drawable for the horizontal HSB, HSL, and alpha model sliders.
+
 ### colorSliderKnobVertical
+The knob Drawable for the vertical HSB, HSL, and alpha model sliders.
+
 ### colorKnobCircleBackground
+This is the background for the knob for the main color graph of the picker. It will serve as the outline for the foreground knob as well.
+
 ### colorKnobCircleForeground
+This is the white part of the knob for the main color graph of the picker. It will be tinted by the selected color. It helps to use the same dimensions as the background and filling the unused pixels with transparency for alignment purposes.
+
 ### radioButtonStyle
 These are the buttons next to each available color display mode. They need to have a checked state to indicate which mode the user has selected.
 
