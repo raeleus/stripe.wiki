@@ -3,9 +3,9 @@ PopColorPicker is an advanced color picker for use with Scene2D. It allows you t
 # PopColorPickerStyle
 The PopColorPicker is comprised of many component widgets, so the style is fairly large:
 
-## titleBarBackground
+* titleBarBackground  
 This is the background for the title and buttons along the top of the widget.
-## labelStyle
+### labelStyle
 ## textButtonStyle
 ## fileTextButtonStyle
 scrollPaneStyle
