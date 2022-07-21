@@ -3,32 +3,37 @@ PopColorPicker is an advanced color picker for use with Scene2D. It allows you t
 # PopColorPickerStyle
 The PopColorPicker is comprised of many component widgets, so the style is fairly large:
 
-* titleBarBackground  
+### titleBarBackground  
 This is the background for the title and buttons along the top of the widget.
+
 ### labelStyle
-## textButtonStyle
-## fileTextButtonStyle
-scrollPaneStyle
-colorSwatch
-colorSwatchNew
-colorSwatchPopBackground
-previewSwatchBackground
-previewSwatchOld
-previewSwatchNew
-previewSwatchSingleBackground
-previewSwatchSingle
-textFieldStyle
-hexTextFieldStyle
-colorSwatchPopPreview
-colorSliderBackground
-colorSliderKnobHorizontal
-colorSliderKnobVertical
-colorKnobCircleBackground
-colorKnobCircleForeground
-radioButtonStyle
-increaseButtonStyle
-decreaseButtonStyle
-checkerBackground
+This is the style used to draw the majority of labels in the widget.
+
+### textButtonStyle
+This is the style used for the "OK" and "Cancel" buttons.
+
+### fileTextButtonStyle
+### scrollPaneStyle
+### colorSwatch
+### colorSwatchNew
+### colorSwatchPopBackground
+### previewSwatchBackground
+### previewSwatchOld
+### previewSwatchNew
+### previewSwatchSingleBackground
+### previewSwatchSingle
+### textFieldStyle
+### hexTextFieldStyle
+### colorSwatchPopPreview
+### colorSliderBackground
+### colorSliderKnobHorizontal
+### colorSliderKnobVertical
+### colorKnobCircleBackground
+### colorKnobCircleForeground
+### radioButtonStyle
+### increaseButtonStyle
+### decreaseButtonStyle
+### checkerBackground
 
 # Showing the PopColorPicker
 
