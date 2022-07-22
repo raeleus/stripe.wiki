@@ -1,4 +1,4 @@
-PopColorPicker is an advanced color picker for use with Scene2D. It allows you to mix your own color using HSB or HSL color models. You can also select from preconfigured color swatches or create your own. It is built on top of the PopTable class, so make sure to check the documentation for all the available options.
+PopColorPicker is an advanced color picker for use with Scene2D. It allows you to mix your own color using HSB or HSL color models. You can also select from preconfigured color swatches or create your own. It is built on top of the PopTable class, so make sure to [check the documentation](https://github.com/raeleus/stripe/wiki/PopTable) for all the available options.
 
 ![image](https://user-images.githubusercontent.com/12948924/180364626-c0b93c3a-f201-4c8f-a393-8aab59a8ae37.png)
 
@@ -81,6 +81,48 @@ These are the buttons next to the color fields that allow the user to increase t
 
 ### checkerBackground
 This should be a tileable drawable that will serve as the background for any color that shows trans
+
+# How to Include PopColorPicker in your Project
+
+PopColorPicker has been moved into a separate project to allow users to use the Stripe Widgets without forcing them to import the [TenPatchDrawable class](https://github.com/raeleus/TenPatch).
+
+### Core Dependency
+Add the following to your root build.gradle:
+```groovy
+allprojects {
+    repositories {
+	...
+	maven { url 'https://jitpack.io' }
+    }
+}
+```
+
+Add the dependency to your core project:
+```groovy
+dependencies {
+    ...
+    implementation 'com.github.raeleus.stripe:colorpicker:1.4.0'
+}
+```
+
+### HTML5 Dependency
+Add the dependency to your html project of your root build.gradle if you want HTML5/GWT support:
+```groovy
+project(":html") {
+    apply plugin: "gwt"
+    apply plugin: "war"
+
+    dependencies {
+        ...
+        implementation 'com.github.raeleus.stripe:colorpicker:1.4.0:sources'
+    }
+}
+```
+
+Add the following inherits line to your GdxDefinition.gwt.xml in the html project:  
+`
+<inherits name="com.ray3k.stripe" />
+`
 
 # Showing the PopColorPicker
 
